@@ -44,20 +44,8 @@ btnIMC.addEventListener("click", function () {
     }
     const imc = calcularIMC(peso.value, estatura.value);
 
-    if (imc < 18.5) {
-        bgIMC.classList.add("bg-blue-100")
-        return
-    }
-    else if (imc < 25) {
-        bgIMC.classList.add("bg-emerald-100")
-        return
-    }
-    else if (imc < 30) {
-        bgIMC.classList.add("bg-amber-100")
-        return
-    }
-    else if (imc >= 30){
-        bgIMC.classList.add("bg-red-100")
-        return
-    }
+    bgIMC.classList.toggle("bg-blue-100", imc < 18.5);
+    bgIMC.classList.toggle("bg-emerald-100", imc >= 18.5 && imc < 25);
+    bgIMC.classList.toggle("bg-amber-100", imc >= 25 && imc < 30);
+    bgIMC.classList.toggle("bg-red-100", imc >= 30);
 })
