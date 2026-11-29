@@ -1,0 +1,78 @@
+:root {
+    --fuente: "Montserrat", system-ui, -apple-system, sans-serif;
+
+    --color-crema: #FAF7F0;
+    --color-verde-hoja: #2E7D32;
+    --color-verde-oscuro: #1B5E20;
+    --color-gris-carbón: #2B2B2B;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--color-crema);
+    color: var(--color-gris-carbón);
+    font-family: var(--fuente);
+    margin: 0
+}
+
+header {
+    background: var(--color-verde-hoja);
+    display: flex;
+    justify-content: center;
+    margin-top: 0.5rem;
+}
+
+section {
+    margin-left: 1rem;
+    margin-top: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+h2 {
+    margin: 0;
+}
+
+#section-body {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+#input-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+table {
+    border-collapse: collapse;
+    outline: 1px solid black;
+    width: 50%;
+}
+
+th, td {
+    padding: 0.25rem;
+    outline: 1px solid black;
+}
+
+button {
+    display: flex;
+    align-self: flex-start;
+}
+
+p {
+    margin: 0;
+}
+
+.hidden {
+    display: none;
+}
+
+.error {
+    color: red;
+    font-size: 14px;
+    margin-top: 8px;
+}

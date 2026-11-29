@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mercado Fácil</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap"
+        rel="stylesheet"/>
+        <link rel="stylesheet" href="./css/styles.css">
+        
+    <script src="./main.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Mercado Fácil</h1>
+    </header>
+    <main>
+        <section>
+            <h2>Bienvenido a Mercado Fácil</h2>
+            <div id="section-body">
+                <p>¿Qué productos quieres añadir a tu lista de mercado?</p>
+                <div class="input-lista">
+                    <div>
+                        <label for="Producto">Producto</label>
+                    </div>
+                    <div>
+                        <input type="text" name="Producto" id="inptProducto" required>
+                    </div>
+                    <div>
+                        <p id="advertencia" class="hidden error"></p>
+                    </div>
+                </div>
+                <div class="input-lista">
+                    <div>
+                        <label for="Cantidad">Cantidad</label>
+                    </div>
+                    <div>
+                        <input type="number" name="Cantidad" id="inptCantidad" required>
+                    </div>
+                </div>
+                <div class="input-lista">
+                    <div>
+                        <label for="Precio">Precio</label>
+                    </div>
+                    <div>
+                        <input type="number" name="Precio" id="inptPrecio" required>
+                    </div>
+                </div>
+                <button id="Btn">Agregar</button>
+            </div>
+        </section>
+
+        <section>
+            <h2>Mis Productos</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Producto</th>
+                        <th>Cantidad</th>
+                        <th>Precio</th>
+                        <th>Precio Total</th>
+                    </tr>
+                </thead>
+                <tbody id="listaProductos">
+                </tbody>
+            </table>
+        </section>
+    </main>
+</body>
+</html>
